@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXA PROPOSAL - Business Proposal Generator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="nav-container">
+      <a href="../index.html"class="nav-link">← Back to Toolkit</a>
+    </nav>
+  </header>
+
+  <main class="main-container">
+    <div class="hero">
+      <h1 class="logo-text">NEXA<br><span>DIGITALS</span></h1>
+      <p class="est">Est. 2026</p>
+    </div>
+
+    <div class="card glass-card">
+      <h1 class="page-title">NEXA PROPOSAL</h1>
+      <p class="subtitle">Generate winning business proposals — <span class="pay-text">for ₦1,000</span></p>
+
+      <div class="form-grid">
+        <input type="text" id="clientName" placeholder="Client Name">
+        <input type="text" id="projectName" placeholder="Project Name">
+        <input type="text" id="yourCompany" placeholder="Your Company Name">
+        <input type="number" id="budget" placeholder="Project Budget in ₦">
+        <textarea id="problem" placeholder="Client Problem/Challenge"></textarea>
+        <textarea id="solution" placeholder="Your Proposed Solution"></textarea>
+        <textarea id="timeline" placeholder="Timeline: e.g. 4 weeks"></textarea>
+      </div>
+
+      <button class="btn btn-gradient" onclick="unlock()">Generate Proposal</button>
+
+      <!-- PAYWALL -->
+      <div class="card paywall" id="paywallCard">
+        <h2>Unlock Pro Proposal Builder</h2>
+        <p>Pay <b>₦1,000</b> once to Generate + Download PDF</p>
+        <p class="small-text">Professional templates + Branding</p>
+        <button class="btn btn-gradient" id="payBtn">Pay ₦1,000 & Unlock</button>
+      </div>
+
+      <!-- RESULT -->
+      <div id="proposalPreview" class="proposal-preview">
+        <h2>Proposal Preview</h2>
+        <div id="proposalContent">
+          <p style="color:#666; text-align:center">Fill form and generate to unlock</p>
+        </div>
+        <button class="btn btn-gradient" id="downloadBtn" style="display:none; margin-top:20px">Download PDF</button>
+      </div>
+
+    </div>
+    <footer>Made with ❤️ by NEXA DIGITALS © 2026</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
