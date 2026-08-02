@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profit Calculator | NEXA DIGITALS Toolkit</title>
+<meta name="description" content="Professional Profit Calculator for Nigerian Businesses by NEXA DIGITALS. Calculate Revenue, Profit & Margin. ₦1,000 one-time.">
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://js.paystack.co/v1/inline.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="nav-container">
+      <div class="logo"><span class="logo-gradient">NEXA DIGITALS</span></div>
+      <a href="../index.html" class="nav-link">← Back to Toolkit</a>
+    </nav>
+  </header>
+
+  <main class="main-container">
+    <div class="hero">
+      <h1>Profit Calculator</h1>
+      <p>Know your numbers. Scale with confidence.</p>
+    </div>
+
+    <section class="card" id="paywallCard">
+      <h2>Unlock Pro Features</h2>
+      <p>One-time payment of <b>₦1,000</b>. Get PDF Download + Copy + Unlimited Use.</p>
+      <button class="btn btn-primary" onclick="payAndGenerate()">Calculate & Unlock</button>
+    </section>
+
+    <section class="card" id="formCard">
+      <div class="form-grid">
+        <div class="form-group">
+          <label>Selling Price ₦</label>
+          <input type="number" id="selling" placeholder="10000">
+        </div>
+        <div class="form-group">
+          <label>Cost Price ₦</label>
+          <input type="number" id="cost" placeholder="6500">
+        </div>
+        <div class="form-group">
+          <label>Quantity Sold</label>
+          <input type="number" id="qty" placeholder="25">
+        </div>
+        <div class="form-group">
+          <label>Other Expenses ₦</label>
+          <input type="number" id="expenses" placeholder="5000">
+        </div>
+      </div>
+      <button class="btn btn-primary" onclick="payAndGenerate()">Calculate Profit</button>
+    </section>
+
+    <section class="card result" id="resultCard">
+      <h2>Financial Breakdown</h2>
+      <div class="stat-line"><span>Revenue</span><span>₦<span id="revenue">0</span></span></div>
+      <div class="stat-line"><span>Cost of Goods</span><span>₦<span id="cogs">0</span></span></div>
+      <div class="stat-line"><span>Total Expenses</span><span>₦<span id="totalExpenses">0</span></span></div>
+      <div class="stat-line profit"><span>Net Profit</span><span>₦<span id="netProfit">0</span></span></div>
+      <div class="stat-line"><span>Profit Margin</span><span><span id="margin">0</span>%</span></div>
+      
+      <div id="insightBox"></div>
+
+      <div class="action-grid">
+        <button class="btn btn-outline" onclick="copyResult()">Copy Result</button>
+        <button class="btn btn-outline" onclick="downloadResult()">Download PDF</button>
+        <button class="btn btn-outline" onclick="shareWhatsApp()">Share</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made by NEXA DIGITALS © 2026. Building the Future of African Business.</p>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>

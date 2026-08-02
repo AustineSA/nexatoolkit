@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contract Generator - NEXA DIGITALS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="nav-container">
+      <div class="logo"><span class="logo-gradient">NEXA DIGITALS</span></div>
+      <a href="../index.html"class="nav-link">← Back to Toolkit</a>
+    </nav>
+  </header>
+
+  <main class="main-container">
+    <div class="hero">
+      <h1><span class="logo-gradient">Contract Generator</span></h1>
+      <p class="subtitle">Protect your business with professional contracts</p>
+    </div>
+
+    <div class="card" id="inputCard">
+      <h2>Contract Details</h2>
+      <div class="form-grid">
+        <div class="form-group">
+          <label>Your Company</label>
+          <input type="text" id="company" placeholder="NEXA DIGITALS">
+        </div>
+        <div class="form-group">
+          <label>Client Name</label>
+          <input type="text" id="client" placeholder="Client Full Name">
+        </div>
+        <div class="form-group">
+          <label>Project / Service</label>
+          <input type="text" id="project" placeholder="Website Development">
+        </div>
+        <div class="form-group">
+          <label>Contract Value ₦</label>
+          <input type="number" id="value" placeholder="500000">
+        </div>
+        <div class="form-group">
+          <label>Start Date</label>
+          <input type="date" id="startDate">
+        </div>
+        <div class="form-group">
+          <label>End Date</label>
+          <input type="date" id="endDate">
+        </div>
+      </div>
+      <button class="btn btn-primary" id="unlockBtn">Generate & Unlock</button>
+    </div>
+
+    <div class="card" id="paywallCard">
+      <h2><span class="logo-gradient">Unlock Pro Contract</span></h2>
+      <p>Pay <b>₦1,000</b> once to download PDF + Legal Terms + Unlimited Contracts</p>
+      <button class="btn btn-primary" id="payBtn">Pay & Generate Contract</button>
+    </div>
+
+    <div class="card" id="resultCard">
+      <h2><span class="logo-gradient">Contract Preview</span></h2>
+      <div class="receipt-box" id="contractPreview"></div>
+      <div class="action-grid">
+        <button class="btn btn-primary" id="downloadBtn">Download PDF</button>
+        <button class="btn btn-outline" id="copyBtn">Copy Text</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>Made by NEXA DIGITALS © 2026. Building the Future of African Business</footer>
+  <script src="script.js"></script>
+</body>
+</html>

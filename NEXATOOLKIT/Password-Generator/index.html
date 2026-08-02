@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXA PASS - Password Generator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="nav-container">
+      <a href="../index.html" class="nav-link">← Back to Toolkit</a>
+    </nav>
+  </header>
+
+  <main class="main-container">
+    <div class="hero">
+      <h1 class="logo-text">NEXA<br><span>DIGITALS</span></h1>
+      <p class="est">Est. 2026</p>
+    </div>
+
+    <div class="card glass-card">
+      <h1 class="page-title">NEXA PASS</h1>
+      <p class="subtitle">Generate secure passwords instantly — <span class="pay-text">for ₦1,000</span></p>
+
+      <div class="password-display">
+        <input type="text" id="passwordOutput" readonly value="Click Generate">
+        <button class="btn-copy" onclick="copyPassword()">📋</button>
+      </div>
+
+      <div class="controls">
+        <div class="control-group">
+          <label>Password Length: <span id="lengthValue">16</span></label>
+          <input type="range" id="lengthSlider" min="4" max="32" value="16">
+        </div>
+
+        <div class="checkbox-group">
+          <label><input type="checkbox" id="uppercase" checked> Uppercase A-Z</label>
+          <label><input type="checkbox" id="lowercase" checked> Lowercase a-z</label>
+          <label><input type="checkbox" id="numbers" checked> Numbers 0-9</label>
+          <label><input type="checkbox" id="symbols" checked> Symbols !@#$</label>
+        </div>
+      </div>
+
+      <button class="btn btn-gradient" onclick="unlock()">Generate Password</button>
+
+      <!-- PAYWALL -->
+      <div class="card paywall" id="paywallCard">
+        <h2>Unlock Pro Password Gen</h2>
+        <p>Pay <b>₦1,000</b> once to Generate Unlimited</p>
+        <p class="small-text">Military-grade security</p>
+        <button class="btn btn-gradient" id="payBtn">Pay ₦1,000 & Unlock</button>
+      </div>
+
+      <!-- RESULT -->
+      <div class="result-box" id="strengthBox">
+        <h2>Password Strength</h2>
+        <div class="strength-bar">
+          <div id="strengthFill"></div>
+        </div>
+        <p id="strengthText">Generate to check strength</p>
+      </div>
+
+    </div>
+    <footer>Made with ❤️ by NEXA DIGITALS © 2026</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

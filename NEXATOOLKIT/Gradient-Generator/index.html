@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXA GRADIENT - Gradient Generator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="nav-container">
+      <a href="../index.html"class="nav-link">← Back to Toolkit</a>
+    </nav>
+  </header>
+
+  <main class="main-container">
+    <div class="hero">
+      <h1 class="logo-text">NEXA<br><span>DIGITALS</span></h1>
+      <p class="est">Est. 2026</p>
+    </div>
+
+    <div class="card glass-card">
+      <h1 class="page-title">NEXA GRADIENT</h1>
+      <p class="subtitle">Generate premium gradients for your brand — <span class="pay-text">for ₦1,000</span></p>
+
+      <div id="previewBox" class="gradient-preview"></div>
+
+      <div class="controls">
+        <label>Angle: <span id="angleValue">90</span>°</label>
+        <input type="range" id="angleSlider" min="0" max="360" value="90">
+      </div>
+
+      <button class="btn btn-gradient" onclick="unlock()">Generate New Gradient</button>
+
+      <!-- PAYWALL -->
+      <div class="card paywall" id="paywallCard">
+        <h2>Unlock Pro Gradients</h2>
+        <p>Pay <b>₦1,000</b> once to Generate + Copy CSS</p>
+        <p class="small-text">After payment, generate unlimited gradients</p>
+        <button class="btn btn-gradient" id="payBtn">Pay ₦1,000 & Unlock</button>
+      </div>
+
+      <!-- RESULT -->
+      <div class="result-box" id="resultCard">
+        <h2>Your CSS Code</h2>
+        <div class="code-box">
+          <code id="cssCode">background: linear-gradient(90deg, #00E5FF 0%, #FF00C8 100%);</code>
+        </div>
+        <button class="btn btn-outline" id="copyBtn">Copy CSS</button>
+      </div>
+
+    </div>
+    <footer>Made with ❤️ by NEXA DIGITALS © 2026</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXA VAT - VAT Calculator Nigeria</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="nav-container">
+      <a href="../index.html"class="nav-link">← Back to Toolkit</a>
+    </nav>
+  </header>
+
+  <main class="main-container">
+    <div class="hero">
+      <h1 class="logo-text">NEXA<br><span>DIGITALS</span></h1>
+      <p class="est">Est. 2026</p>
+    </div>
+
+    <div class="card glass-card">
+      <h1 class="page-title">NEXA VAT</h1>
+      <p class="subtitle">Calculate VAT 7.5% for Nigeria — <span class="pay-text">for ₦1,000</span></p>
+
+      <div class="calc-type">
+        <button class="btn-type active" data-type="add">Add VAT</button>
+        <button class="btn-type" data-type="remove">Remove VAT</button>
+      </div>
+
+      <input type="number" id="amount" placeholder="Enter Amount in ₦">
+      <input type="number" id="vatRate" value="7.5" placeholder="VAT Rate %">
+
+      <button class="btn btn-gradient" onclick="unlock()">Calculate VAT</button>
+
+      <!-- PAYWALL -->
+      <div class="card paywall" id="paywallCard">
+        <h2>Unlock Pro VAT Calculator</h2>
+        <p>Pay <b>₦1,000</b> once for Unlimited Calculations</p>
+        <p class="small-text">Custom VAT rates + Export results</p>
+        <button class="btn btn-gradient" id="payBtn">Pay ₦1,000 & Unlock</button>
+      </div>
+
+      <!-- RESULT -->
+      <div class="result-box" id="resultCard">
+        <h2>Calculation Result</h2>
+        <div class="result-grid">
+          <div class="result-item">
+            <p>Original Amount</p>
+            <h3 id="originalAmt">₦0.00</h3>
+          </div>
+          <div class="result-item">
+            <p>VAT Amount</p>
+            <h3 id="vatAmt">₦0.00</h3>
+          </div>
+          <div class="result-item highlight">
+            <p>Total Amount</p>
+            <h3 id="totalAmt">₦0.00</h3>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <footer>Made with ❤️ by NEXA DIGITALS © 2026</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

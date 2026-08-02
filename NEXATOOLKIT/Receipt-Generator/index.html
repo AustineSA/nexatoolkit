@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Receipt Generator - NEXA DIGITALS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="nav-container">
+      <div class="logo"><span class="logo-gradient">NEXA DIGITALS</span></div>
+      <a href="../index.html"class="nav-link">← Back to Toolkit</a>
+    </nav>
+  </header>
+
+  <main class="main-container">
+    <div class="hero">
+      <h1><span class="logo-gradient">Receipt Generator</span></h1>
+      <p class="subtitle">Create professional branded receipts in 10 seconds</p>
+    </div>
+
+    <div class="card" id="inputCard">
+      <h2>Receipt Details</h2>
+      <div class="form-grid">
+        <div class="form-group">
+          <label>Your Business Name</label>
+          <input type="text" id="businessName" placeholder="NEXA DIGITALS">
+        </div>
+        <div class="form-group">
+          <label>Customer Name</label>
+          <input type="text" id="customerName" placeholder="John Doe">
+        </div>
+        <div class="form-group">
+          <label>Item / Service</label>
+          <input type="text" id="item" placeholder="Website Design Package">
+        </div>
+        <div class="form-group">
+          <label>Amount ₦</label>
+          <input type="number" id="amount" placeholder="150000">
+        </div>
+        <div class="form-group">
+          <label>Payment Method</label>
+          <select id="paymentMethod">
+            <option>Bank Transfer</option>
+            <option>Cash</option>
+            <option>POS</option>
+          </select>
+        </div>
+      </div>
+      <button class="btn btn-primary" id="unlockBtn">Generate & Unlock</button>
+    </div>
+
+    <div class="card" id="paywallCard">
+      <h2><span class="logo-gradient">Unlock Pro Receipt</span></h2>
+      <p>Pay <b>₦1,000</b> once to download PDF + Remove NEXA Watermark + Unlimited Receipts</p>
+      <button class="btn btn-primary" id="payBtn">Pay & Generate Receipt</button>
+    </div>
+
+    <div class="card" id="resultCard">
+      <h2><span class="logo-gradient">Receipt Preview</span></h2>
+      <div class="receipt-box" id="receiptPreview"></div>
+      <div class="action-grid">
+        <button class="btn btn-primary" id="downloadBtn">Download PDF</button>
+        <button class="btn btn-outline" id="copyBtn">Copy Text</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>Made by NEXA DIGITALS © 2026. Building the Future of African Business</footer>
+  <script src="script.js"></script>
+</body>
+</html>
